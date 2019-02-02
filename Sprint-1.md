@@ -9,6 +9,10 @@ ____
 > * Objetivos del proceso de pruebas. Por ejemplo si el enfoque es en la parte funcional o no funcional; si el enfoque es alcanzar cobertura de código o detectar defectos; si las pruebas son exploratorias o no.
 > * Funcionalidades a probar
 > * Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia
+>
+> <img src="https://miso-4208-labs.gitlab.io/book/assets/ideal-automated-testing-pyramid.jpg" width="200">
+
+
 
 ### 2. Explicación general de las aplicaciones.
 ### 3. Identificación de las funcionalidades que cree hacen parte del core de las aplicaciones y deben ser probadas.
