@@ -3,7 +3,7 @@
 En esta semana hicimos la exploración de las aplicaciones sobre las cuales vamos a trabajar las cuales son:
 ### [1. LimeSurvey](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1-:-LimeSurvey)
 ### [2. RunnerUp](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1-:-RunnerUp)
-### [3. Loop Habit Tracke](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1-:-Loop Habit Tracke)
+### [3. Loop Habit Tracke](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1-:-Loop-Habit-Tracke)
 ____
 
 
