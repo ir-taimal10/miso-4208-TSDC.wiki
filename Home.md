@@ -1,9 +1,10 @@
-Welcome to the miso-4208-TSDC wiki!
+La presente Pagina tiene como objetivo Presentar el Proyecto de Clase 201910_MISO4208_01.
 
+Tabla de contenido
 
-Proyecto desarrollado para la aplicación de conocimientos aprendidos en la clase de 201910_MISO4208_01 - PRUEBAS AUTOMÁTICAS
+1. Bitácora
 
-Integrantes:
-
-* Ivan Ricardo Taimal Narváez
-* Fredy Gonzalo Captuayo Novoa
+2. Descripción de Herramientas a trabajar
+### [1. LimeSurvey](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1-:-LimeSurvey)
+### [2. RunnerUp](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1-:-RunnerUp)
+### [3. Loop Habit Tracke](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1-:-Loop-Habit-Tracke)
