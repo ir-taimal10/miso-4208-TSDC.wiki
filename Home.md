@@ -8,8 +8,8 @@ El Presente proyecto es presentado por:
 ### Tabla de contenido
 ### [1. Bitácora](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/Bit%C3%A1cora)
 ### 2. Descripción de Herramientas a trabajar
-   ### [2.1. LimeSurvey](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1-:-LimeSurvey)
-   ### [2.2. RunnerUp](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1-:-RunnerUp)
-   ### [2.3. Loop Habit Tracke](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1-:-Loop-Habit-Tracke)
+   ### [2.1. SUP-LimeSurvey](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1-:-LimeSurvey)
+   ### [2.2. AUT-RunnerUp](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1-:-RunnerUp)
+   ### [2.3. AUT-Loop Habit Tracke](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1-:-Loop-Habit-Tracke)
 
 
