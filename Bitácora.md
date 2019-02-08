@@ -1,13 +1,13 @@
-># Sprint 0
->## Semana 1
->1. Pruebas exploratorias
->2. Realizar setup
->3. Links a aplicaciones.
+# Sprint 0
+## Semana 1
+1. Pruebas exploratorias
+2. Realizar setup
+3. Links a aplicaciones.
 las aplicaciones que seleccionamos para hacer ejecutar nuestro proyecto de pruebas son:
-Limesurvey
-Limesurvey
-
->4. Criticas
+### Limesurvey
+### RunnerUp
+### Loop Habit Tracke
+____
 
 
 ># Sprint 1
