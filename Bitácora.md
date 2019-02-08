@@ -1,9 +1,9 @@
 # Sprint 0
 ## Semana 1
 En esta semana hicimos la exploración de las aplicaciones sobre las cuales vamos a trabajar las cuales son:
-### 1. Limesurvey
-### 2. RunnerUp
-### 3. Loop Habit Tracke
+### [1. LimeSurvey](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1---LimeSurvey)
+### [2. RunnerUp](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1---LimeSurvey)
+### [3. Loop Habit Tracke](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1---LimeSurvey)
 ____
 
 
