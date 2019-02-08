@@ -3,6 +3,10 @@
 >1. Pruebas exploratorias
 >2. Realizar setup
 >3. Links a aplicaciones.
+las aplicaciones que seleccionamos para hacer ejecutar nuestro proyecto de pruebas son:
+Limesurvey
+Limesurvey
+
 >4. Criticas
 
 
