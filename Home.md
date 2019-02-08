@@ -11,5 +11,5 @@ El Presente proyecto es presentado por:
    ### [2.1. SUP-LimeSurvey](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1-:-LimeSurvey)
    ### [2.2. AUT-RunnerUp](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1-:-RunnerUp)
    ### [2.3. AUT-Loop Habit Tracke](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1-:-Loop-Habit-Tracke)
-
-
+### [3. Bitácora](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/AUT-1-:-LimeSurvey)
+### 4. Sprint 1
