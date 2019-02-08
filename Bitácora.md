@@ -11,6 +11,8 @@ ____
 >## Semana 2
 >1. estrategia de pruebas  tres aplicaciones seleccionadas
 >2. arquitectura del proyecto de pruebas
+![architecture](images/architecture_v1.PNG)
+
 >3. subir video  de avance arquitectura de pruebas estrategia de pruebas  por que tomamos la estrategía.
 >## Semana 3
 >## Semana 4
