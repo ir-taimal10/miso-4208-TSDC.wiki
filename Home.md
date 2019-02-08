@@ -6,7 +6,7 @@ El Presente proyecto es presentado por:
 * Fredy Gonzalo Captuayo Novoa     MISO
 
 ### Tabla de contenido
-### [1. Bitácora](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/Bit%C3%A1cora)
+### [1. Bitácora](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/1.-Bit%C3%A1cora)
 ### 2. Descripción de Herramientas a trabajar
 ### [2.1. SUP-LimeSurvey](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/2.1.-SUT-LimeSurvey)
 ### [2.2. AUT-RunnerUp](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/2.2.-AUT-RunnerUp)
