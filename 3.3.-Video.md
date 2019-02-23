@@ -1,0 +1,1 @@
+A continuación se adjunta el video con la definición del plan de pruebas
