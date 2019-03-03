@@ -19,5 +19,5 @@
 ### [4.2. Arquitectura de pruebas](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/4.2.-Arquitectura-del-proyecto)
 ### [4.2.1. App](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/4.2.1.-App)
 ### [4.2.2. Diccionario de datos](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/4.2.2.-Diccionario-de-datos)
-### [4.3. Resultados de pruebas](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/4.3.-Resultados-de-pruebas)
+### [4.3. Resultados de estrategia](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/4.3.-Resultados-de-estrategia-de-pruebas)
 ### [4.4. Video]()
