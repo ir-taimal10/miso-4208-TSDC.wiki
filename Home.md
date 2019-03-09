@@ -26,7 +26,7 @@ El Presente proyecto es presentado por:
 >>### [3.3. Video](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/Bit%C3%A1cora)
 
 >### [4. Sprint 2](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/4.-Sprint-2)
->>### [4.1. Estrategia de Pruebas](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/4.1.-Estrategia-de-Pruebas/_edit)
+>>### [4.1. Estrategia de Pruebas](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/4.1.-Estrategia-de-Pruebas)
 >>### [4.2. Arquitectura de pruebas](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/4.2.-Arquitectura-del-proyecto)
 >>>### [4.2.1. App](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/4.2.1.-App)
 >>>### [4.2.2. Diccionario de datos](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/4.2.2.-Diccionario-de-datos)
