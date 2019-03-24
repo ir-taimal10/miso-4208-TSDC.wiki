@@ -21,7 +21,7 @@
 ### [4.2.2. Diccionario de datos](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/4.2.2.-Diccionario-de-datos)
 ### [4.3. Resultados de estrategia](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/4.3.-Resultados-de-estrategia-de-pruebas)
 ### [4.4. Video]()
-### [5. Sprint 2](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/5.-Sprint-3)
+### [5. Sprint 3](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/5.-Sprint-3)
 ### [5.1. Estrategia de Pruebas](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/5.1.-Estrategia-de-Pruebas)
 ### [5.2. Arquitectura de pruebas](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/5.2.-Arquitectura-del-proyecto)
 ### [5.2.1. App](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/5.2.1.-App)
