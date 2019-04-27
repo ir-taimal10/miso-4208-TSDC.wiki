@@ -43,6 +43,6 @@ El Presente proyecto es presentado por:
 
 >### [6. Sprint 4](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/6.-Sprint-4)
 >>### [6.1. Arquitectura de pruebas](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/6.1.-Arquitectura-del-proyecto)
->>>### [6.2. App](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/6.2.-App)
+>>### [6.2. App](https://github.com/ir-taimal10/miso-4208-TSDC/wiki/6.2.-App)
 >>### [6.3. Video]()
 
